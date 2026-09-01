@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="DeskToCouch privacy policy.">
+  <title>Privacy Policy — DeskToCouch</title>
+  <link rel="icon" href="assets/desk-to-couch.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header><div class="shell topbar"><a class="brand" href="index.html" aria-label="DeskToCouch home"><img src="assets/desk-to-couch.svg" alt=""><span>DeskToCouch</span></a><nav aria-label="Main navigation"><ul><li><a href="index.html">Home</a></li><li><a href="privacy.html" aria-current="page">Privacy</a></li><li><a href="support.html">Support</a></li></ul></nav></div></header>
+  <main id="main-content" class="shell">
+    <header class="page-header"><p class="eyebrow">DeskToCouch Studio</p><h1>Privacy Policy</h1><p>Publisher: DeskToCouch Studio<br>Effective date: September 1, 2026<br>Contact: <a href="mailto:benjellounm04@gmail.com">benjellounm04@gmail.com</a></p></header>
+    <article class="document">
+      <section class="content-card"><h2>Local by design</h2><p>DeskToCouch is designed to work on your Windows PC. It saves the configuration needed to switch safely between your Desk and Couch setups. It does not require an account.</p></section>
+      <section class="content-card"><h2>Information DeskToCouch stores</h2><ul><li>Desk and Couch display profiles: display names, Windows monitor device paths, Windows display source names, selected topology, and assignment dates.</li><li>Desk and Couch audio profiles: audio device names, Windows audio endpoint IDs, assignment dates, and whether an output is also used for communications.</li><li>Launcher preferences: the selected launcher type and, for a local custom launcher, its executable path, working folder, and optional arguments.</li><li>App preferences: setup progress and style, automation choices, Windows-start and close-to-tray choices, launcher-cleanup preference, and background-motion preference.</li></ul><p>Display paths and audio endpoint IDs are Windows device identifiers. A custom launcher path or arguments may reveal installed software or folders, so treat your settings file as private local information.</p></section>
+      <section class="content-card"><h2>Where information is stored</h2><p>For portable and Inno Setup installations, DeskToCouch normally stores local data in <code>%LocalAppData%\DeskToCouch</code>.</p><ul><li><code>settings.json</code> stores saved profiles and preferences.</li><li><code>pending-display-recovery.json</code> temporarily stores the prior display configuration while a change is waiting for Keep or Revert. It includes native display path and mode data, requested display identity and topology, state, and timestamps. The app removes it after confirmation or rollback, but it can remain after an interruption so recovery is possible on the next start.</li></ul><p>Microsoft Store/MSIX installations can use Windows-managed package storage or file-system redirection. Use DeskToCouch's <strong>Open settings folder</strong> action to see the active location.</p></section>
+      <section class="content-card"><h2>Diagnostics and logs</h2><p>Activity history and launcher diagnostics are displayed for the current session. The current release does not automatically write an ongoing diagnostic log file. A <code>Logs</code> folder at <code>%LocalAppData%\DeskToCouch\Logs</code>, if present, may contain files copied from an earlier version.</p><p>Choosing <strong>Copy launcher diagnostics</strong> puts those visible diagnostics on your Windows clipboard only when you select it.</p></section>
+      <section class="content-card"><h2>Data collection and sharing</h2><p>DeskToCouch does not collect, upload, share, sell, or transmit your settings, profiles, device identifiers, recovery data, diagnostics, or controller information to DeskToCouch Studio or other third parties. It does not include telemetry, analytics, advertising, cloud synchronization, purchases, or account sign-in.</p><p>DeskToCouch can open Steam, the Xbox app, Playnite, or a local executable when you choose a launcher feature. Those products are separate and may handle information under their own privacy policies. DeskToCouch does not send your saved profiles to them.</p></section>
+      <section class="content-card"><h2>Removing local data</h2><ol><li>Exit DeskToCouch completely from its notification-area menu.</li><li>Uninstall the app if you no longer want it. Portable and Inno Setup uninstall do not automatically remove <code>%LocalAppData%\DeskToCouch</code>.</li><li>After the app is closed, delete the DeskToCouch folder to remove retained profiles, recovery information, and any logs. You may also remove a legacy <code>%LocalAppData%\CouchMode</code> folder if you no longer need previous-version data.</li></ol><p>For Microsoft Store/MSIX installations, Windows manages package-private data during uninstall. Also check <code>%LocalAppData%\DeskToCouch</code>, if present.</p></section>
+      <section class="content-card"><h2>Changes to this policy</h2><p>If DeskToCouch changes how it handles local information, this policy will be updated with a new effective date.</p></section>
+    </article>
+  </main>
+  <footer><div class="shell footer-row"><p>© 2026 DeskToCouch Studio</p><p><a href="privacy.html">Privacy</a> · <a href="support.html">Support</a></p></div></footer>
+</body>
+</html>

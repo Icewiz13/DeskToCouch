@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">DeskToCouch</title>
+  <desc id="desc">A wide rounded display flows into a broad couch with clear armrests on a dark navy tile.</desc>
+  <defs>
+    <linearGradient id="base" x1="56" y1="40" x2="456" y2="476" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#07111F"/>
+      <stop offset="1" stop-color="#142D4B"/>
+    </linearGradient>
+    <linearGradient id="display" x1="105" y1="105" x2="407" y2="291" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#55CBFF"/>
+      <stop offset=".54" stop-color="#379DE8"/>
+      <stop offset="1" stop-color="#7964E3"/>
+    </linearGradient>
+    <linearGradient id="couch" x1="96" y1="270" x2="416" y2="420" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#263F63"/>
+      <stop offset=".58" stop-color="#1A3151"/>
+      <stop offset="1" stop-color="#172945"/>
+    </linearGradient>
+    <linearGradient id="couchEdge" x1="74" y1="351" x2="438" y2="351" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#54C9FF"/>
+      <stop offset=".52" stop-color="#458FD9"/>
+      <stop offset="1" stop-color="#826BE8"/>
+    </linearGradient>
+  </defs>
+  <rect x="20" y="20" width="472" height="472" rx="104" fill="url(#base)" stroke="#263F5D" stroke-width="8"/>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <rect x="76" y="82" width="360" height="232" rx="58" fill="#102845" stroke="url(#display)" stroke-width="25"/>
+    <path d="M134 344v-18c0-40 32-72 72-72h100c40 0 72 32 72 72v18" fill="url(#couch)" stroke="#53C7FA" stroke-width="22"/>
+    <path d="M74 413v-70c0-30 24-54 54-54s54 24 54 54v14h148v-14c0-30 24-54 54-54s54 24 54 54v70H74Z" fill="url(#couch)" stroke="url(#couchEdge)" stroke-width="24"/>
+    <path d="M126 413v25M386 413v25" fill="none" stroke="#8069E6" stroke-width="21"/>
+  </g>
+</svg>
